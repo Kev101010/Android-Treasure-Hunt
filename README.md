@@ -11,3 +11,6 @@ Quick Overview:
 - Timer will pause once the user successfully finds a location
 - There is a victory screen at the end of the game
 - GPS function to determine if user is within 5 meters of location using latitude and longitude 
+
+Video Demo: 
+https://drive.google.com/file/d/1WWcrvbmmiRrSSH6wB9xQ7WISzKR9ftGc/view?usp=sharing
